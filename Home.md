@@ -24,7 +24,7 @@ Pen testing follows a structured approach, employing a predefined methodology. S
  
 Bug bounty programs take a decentralized approach, relying on external researchers or ethical hackers to independently search for vulnerabilities. Researchers employ their methods, tools, and techniques to discover vulnerabilities within the defined scope. Organizations review submissions, verify their validity, and reward researchers accordingly.
 
-> * **Scope: Pen Testing Vs. Bug Bounty**
+**Scope: Pen Testing Vs. Bug Bounty**
  
 **Pen Testing**
 
@@ -34,7 +34,7 @@ Pen testing typically focuses on specific systems, networks, or applications agr
 
 Bug bounty programs offer flexibility, allowing individuals or groups participating in the program to test any system or application owned or operated by the business. The scope is broader, encompassing a wider range of digital assets.
 
-> * **Cost: Pen Testing Vs. Bug Bounty** 
+**Cost: Pen Testing Vs. Bug Bounty** 
 
 **Pen Testing**
 
